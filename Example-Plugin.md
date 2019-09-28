@@ -13,7 +13,8 @@ Maven:
 	<groupId>com.github.e3ndr</groupId>
 	<artifactId>UltimateLib</artifactId>
 	<version>master-SNAPSHOT</version>
-</dependency>```
+</dependency>
+```
 
 Now that we have the plugin on our buildpath we can make our classes and yaml file.
 
@@ -21,7 +22,8 @@ Create a file in your resources folder called "ultimate.yml" and fill it with th
 ```yml
 name: ExamplePlugin
 main: cf.e3ndr.UltimateLib.Example.Plugin
-color: '&5'```
+color: '&5'
+```
 
 Create a class under "cf.e3ndr.UltimateLib.Example.Plugin" that extends "UltimatePlugin" and fill it with this:
 ```java
@@ -34,7 +36,8 @@ Create a class under "cf.e3ndr.UltimateLib.Example.Plugin" that extends "Ultimat
 	@Override
 	protected void pluginDisable(UltimateLib lib) {
 		this.getLogger().println("Goodbye!");
-	}```
+	}
+```
 
 While you're at it create a class called "CommandExec" that implements "CommandExec" and fill it with this:
 ```java
@@ -42,6 +45,7 @@ While you're at it create a class called "CommandExec" that implements "CommandE
 	public boolean onCommand(WrappedPlayer executor, String alias, String[] args) {
 		executor.sendMessage("Hello " + executor.getName() + "!");
 		return true;
-	}```
+	}
+```
 
 Compile and put both the Example plugin and the UltimateLib jar into your bukkit plugins folder and start your server!
