@@ -48,4 +48,4 @@ While you're at it create a class called "CommandTest" that implements "CommandE
 	}
 ```
 
-Compile the plugin and put it in `<server dir>/UltimateLib/plugins/` (putting it in the normal plugins folder works but Bukkit will throw errors as it tries to load it as a Bukkit plugin. Make sure to include UltimateLib. When the server starts run `/test`!
+Compile the plugin and put it in `<server dir>/UltimateLib/plugins/` (putting it in the normal plugins folder works but Bukkit will throw errors as it tries to load it as a Bukkit plugin.) Make sure to include UltimateLib and then when the server starts run `/test`!
