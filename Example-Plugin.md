@@ -29,7 +29,7 @@ Create a class under "cf.e3ndr.UltimateLib.Example.Plugin" that extends "Ultimat
 ```java
 	@Override
 	protected void pluginEnable(UltimateLib lib) {
-		this.getLogger().println("Hello I\'m the Test plugin wrapped under UltimateLib!");
+		this.getLogger().println("Hello I\'m the Example plugin wrapped under UltimateLib!");
 		this.registerCommand("", new String[] {"test", "testplugin"}).setExecutor(new CommandExec());
 	}
 	
@@ -48,4 +48,4 @@ While you're at it create a class called "CommandExec" that implements "CommandE
 	}
 ```
 
-Compile and put both the Example plugin and the UltimateLib jar into your bukkit plugins folder and start your server!
+Compile and put both the Example plugin and the UltimateLib jar into your bukkit plugins folder and start the server and run /test!
