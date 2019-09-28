@@ -25,7 +25,7 @@ main: cf.e3ndr.UltimateLib.Example.Plugin
 color: '&5'
 ```
 
-Create a class under "cf.e3ndr.UltimateLib.Example.Plugin" that extends "UltimatePlugin" and fill it with this:
+Create a class under "cf.e3ndr.UltimateLib.Example" named "Plugin" that extends "UltimatePlugin" and fill it with this:
 ```java
 	@Override
 	protected void pluginEnable(UltimateLib lib) {
