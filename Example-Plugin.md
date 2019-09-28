@@ -10,7 +10,7 @@ Maven:
 </repository>
 
 <dependency>
-	<groupId>cf.e3ndr</groupId>
+	<groupId>com.github.e3ndr</groupId>
 	<artifactId>UltimateLib</artifactId>
 	<version>3</version>
 </dependency>
