@@ -10,9 +10,9 @@ Maven:
 </repository>
 
 <dependency>
-	<groupId>com.github.e3ndr</groupId>
+	<groupId>cf.e3ndr</groupId>
 	<artifactId>UltimateLib</artifactId>
-	<version>master-SNAPSHOT</version>
+	<version>3</version>
 </dependency>
 ```
 
@@ -30,7 +30,7 @@ Create a class under "cf.e3ndr.UltimateLib.Example" named "Plugin" that extends 
 	@Override
 	protected void pluginEnable(UltimateLib lib) {
 		this.getLogger().println("Hello I\'m the Example plugin wrapped under UltimateLib!");
-		this.registerCommand("", new String[] {"test", "testplugin"}).setExecutor(new CommandExec());
+		this.registerCommand("", new String[] {"test", "testplugin"}).setExecutor(new CommandTest());
 	}
 	
 	@Override
@@ -39,7 +39,7 @@ Create a class under "cf.e3ndr.UltimateLib.Example" named "Plugin" that extends 
 	}
 ```
 
-While you're at it create a class called "CommandExec" that implements "CommandExec" and fill it with this:
+While you're at it create a class called "CommandTest" that implements "CommandExec" and fill it with this:
 ```java
  	@Override
 	public boolean onCommand(WrappedPlayer executor, String alias, String[] args) {
