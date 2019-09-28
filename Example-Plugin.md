@@ -12,7 +12,7 @@ Maven:
 <dependency>
 	<groupId>com.github.e3ndr</groupId>
 	<artifactId>UltimateLib</artifactId>
-	<version>3</version>
+	<version>master-SNAPSHOT</version>
 </dependency>
 ```
 
