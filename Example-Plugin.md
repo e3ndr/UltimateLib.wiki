@@ -48,4 +48,4 @@ While you're at it create a class called "CommandExec" that implements "CommandE
 	}
 ```
 
-Compile and put both the Example plugin and the UltimateLib jar into your bukkit plugins folder and start the server and run /test!
+Compile and put both the Example plugin and the UltimateLib jar into your bukkit plugins folder and start the server and run `/test`!
