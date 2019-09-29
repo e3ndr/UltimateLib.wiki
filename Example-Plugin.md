@@ -23,6 +23,7 @@ Create a file in your resources folder called "ultimate.yml" and fill it with th
 name: ExamplePlugin
 main: cf.e3ndr.UltimateLib.Example.Plugin
 color: '&a'
+version: '1'
 ```
 
 Create a class under "cf.e3ndr.UltimateLib.Example" named "Plugin" that extends "UltimatePlugin" and fill it with this:
