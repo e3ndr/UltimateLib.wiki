@@ -43,9 +43,8 @@ Create a class under "cf.e3ndr.UltimateLib.Example" named "Plugin" that extends 
 While you're at it create a class called "CommandTest" that implements "CommandExec" and fill it with this:
 ```java
  	@Override
-	public boolean onCommand(WrappedPlayer executor, String alias, String[] args) {
+	public void onCommand(WrappedPlayer executor, String alias, String[] args) {
 		executor.sendMessage("Hello " + executor.getName() + "!");
-		return true;
 	}
 ```
 
